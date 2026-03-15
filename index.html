@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Form</title>
+<style>
+
+    body{
+        color:rgb(97, 3, 6);
+        background-color: rgb(218, 124, 143);
+    }
+    input{
+        background-color: rgb(235, 235, 243);
+    }
+    label{
+        color: rgb(80, 5, 5);
+    }
+</style>
+</head>
+<body>
+    <center>
+ <h1><b>Ma'lumotnoma</b></h1>
+ <br>
+ <br>
+ <br>
+<label for="ism">Ism:</label>  
+<input type="text"
+name="ism"
+id="ism"
+placeholder="Ismingizni kiriting"
+required maxlength="20"
+minlength="2">
+<br>
+
+<br>
+<label for="familiya">Familiya:</label>  
+<input type="text"
+name="familiya"
+id="familiya"
+placeholder="Familiyangizni kiriting"
+required maxlength="20"
+minlength="2">
+<br>
+
+<br>
+<label for="dadangiz">Dadangiz:</label>  
+<input type="text"
+name="dadangiz"
+id="dadangiz"
+placeholder="Dadangiz  kiriting"
+required maxlength="20"
+minlength="2">
+<br>
+
+<br>
+<label for="onangiz">Onangiz:</label>  
+<input type="text"
+name="onangiz"
+id="onangiz"
+placeholder="onangiz kiriting"
+required maxlength="20"
+minlength="2">
+<br>
+
+<br>
+<label for="aka(uka)">Aka(uka):</label>  
+<input type="text"
+name="aka(uka)"
+id="aka(uka)"
+placeholder="Aka(uka) kiriting"
+required maxlength="20"
+minlength="2">
+<br>
+
+<br>
+<label for="yosh">Yosh:</label>
+<input type="number"
+name="Yosh"
+placeholder="Yoshingizni kiriting"
+id="yosh"
+min="7"
+max="100">
+<br>
+
+<br>
+<label for="o'qish(ish) joyi">O'qish(ish) joyi:</label>  
+<input type="text"
+name="o'qish(ish) joyi"
+id="o'qish(ish) joyi"
+placeholder="O'qish(ish) joyini kiriting"
+rows="5"
+ maxlength="120"
+>
+<br>
+
+<br>
+<label for="bio">Bio:</label>
+<textarea name="bio" id="bio"
+rows="5"
+maxlength="120"></textarea>
+<br>
+
+<br>
+<label for="viloyat">Viloyatingizni kiriting:</label>
+<select name="viloyat" id="viloyat">
+<option value=""
+disabled selected>Tanlang</option>
+<option value="Samarqand">Samarqand</option>
+<option value="toshkent">Toshkent</option>
+<option value="navoiy">Navoiy</option>
+<option value="buxoro">Buxoro</option>
+<option value="jizzax">Jizzax</option>
+<option value="xorazm">Xorazm</option>
+<option value="qoraqalpog'iston">Qoraqalpog'iston</option>
+<option value="qashqadaryo">Qashqadaryo</option>
+<option value="surxondaryo">Surxandaryo</option>
+<option value="farg'ona">Farg'ona</option>
+<option value="andijon">Andijon</option>
+<option value=""></option>
+</select>
+<br>
+
+<br>
+<button type="reset">Tozalash</button>
+<button type="submit">Yuborish</button>
+</center>
+ </form>
+</body>
+</html>
